@@ -20,6 +20,7 @@
 // ===== USER OPTION 3 turns on fonts 12-16 if commented in =
 // default is off
 //#define dislib16_ADVANCED_FONTS_ENABLE
+#define dislib16_ADVANCED_FONTS_ENABLE
 // ==========================================================
 // ==========================================================
 
